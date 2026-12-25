@@ -1,0 +1,9 @@
+{
+  "name": "find-the-style",
+  "version": "1.1.0",
+  "description": "AI skill: find one of 100 animation styles and apply it in three.js or Blender",
+  "bin": { "find-the-style": "bin/install.js" },
+  "files": ["bin", "skills"],
+  "engines": { "node": ">=16.7" },
+  "license": "MIT"
+}
